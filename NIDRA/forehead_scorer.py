@@ -213,7 +213,10 @@ class ForeheadScorer:
         if last_seq_valid_epochs == seq_length:
             raw_predictions = self.session.run(None, {self.input_name: self.processed_data.astype(np.float32)})[0].reshape(-1, 6)
         else:
-            ypred_main = self.session.run(None, {self.input_name: self.processed_data[:self.num_full_seqs].astype(np.float32)})[0].reshape(-1, 6)
+            if self.num_full_seqs > 0:
+                ypred_main = self.session.run(None, {self.input_name: self.processed_data[:self.num_full_seqs].astype(np.float32)})[0].reshape(-1, 6)
+            else:
+                ypred_main = np.empty((0, 6), dtype=np.float32)
             valid_last_seq = last_seq[:last_seq_valid_epochs]
             valid_last_seq = np.expand_dims(valid_last_seq, axis=0)
             ypred_tail = self.session.run(None, {self.input_name: valid_last_seq.astype(np.float32)})[0].reshape(-1, 6)
