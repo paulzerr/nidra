@@ -1,0 +1,107 @@
+name: Build Windows installer
+
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: Optional development version for this build only
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.9'
+          cache: pip
+          cache-dependency-path: |
+            pyproject.toml
+            setup.py
+
+      - name: Set preview version in CI checkout
+        if: inputs.version != ''
+        env:
+          PACKAGE_VERSION: ${{ inputs.version }}
+        run: python tools/release_version.py set "$env:PACKAGE_VERSION"
+
+      - name: Bundle pinned offline manual
+        run: python build_support.py
+
+      - name: Install build dependencies and current source
+        run: |
+          python -m pip install --upgrade pip "setuptools<70.0.0" wheel
+          python -m pip install pyinstaller
+          python -m pip install .
+
+      - name: Cache models and example data
+        uses: actions/cache@v4
+        with:
+          path: |
+            NIDRA/models
+            examples/test_data_zmax
+          key: ${{ runner.os }}-hf-data-v1
+
+      - name: Ensure models and example data are present
+        run: |
+          New-Item -ItemType Directory -Force -Path NIDRA/models | Out-Null
+          New-Item -ItemType Directory -Force -Path examples/test_data_zmax | Out-Null
+          $models = @('ez6.onnx', 'ez6moe.onnx', 'u-sleep-nsrr-2024.onnx', 'u-sleep-nsrr-2024_eeg.onnx')
+          foreach ($model in $models) {
+            if (-not (Test-Path "NIDRA/models/$model")) {
+              Invoke-WebRequest -Uri "https://huggingface.co/pzerr/NIDRA_models/resolve/main/$model" -OutFile "NIDRA/models/$model"
+            }
+          }
+          foreach ($edf in @('EEG_L.edf', 'EEG_R.edf')) {
+            if (-not (Test-Path "examples/test_data_zmax/$edf")) {
+              Invoke-WebRequest -Uri "https://huggingface.co/pzerr/NIDRA_models/resolve/main/$edf" -OutFile "examples/test_data_zmax/$edf"
+            }
+          }
+
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build executable
+        run: python -m PyInstaller NIDRA.spec
+
+      - uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Create self-extracting archive
+        run: |
+          @"
+          ;!@Install@!UTF-8!
+          Title="NIDRA Installer"
+          BeginPrompt="This will install NIDRA. Do you want to continue?"
+          Progress="yes"
+          FinishMessage="Do you want to launch NIDRA now?"
+          RunProgram="NIDRA\NIDRA.exe"
+          ;!@InstallEnd@!
+          "@ | Set-Content -Path sfx_config.txt -Encoding Ascii
+          Set-Location -Path dist
+          & "C:\Program Files\7-Zip\7z.exe" a ..\NIDRA_archive.7z NIDRA
+          if ($LASTEXITCODE -ne 0) { throw 'Archiving failed' }
+          Set-Location -Path ..
+          cmd.exe --% /c copy /b "C:\Program Files\7-Zip\7z.sfx" + sfx_config.txt + NIDRA_archive.7z NIDRA_installer.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Creating installer failed' }
+          & "C:\Program Files\7-Zip\7z.exe" t NIDRA_installer.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Installer archive validation failed' }
+
+      - name: Upload Windows installer for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: nidra-windows-installer
+          path: NIDRA_installer.exe
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 30

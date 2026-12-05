@@ -1,0 +1,46 @@
+name: Build Python package
+
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: Optional development version for this build only
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Set preview version in CI checkout
+        if: inputs.version != ''
+        env:
+          PACKAGE_VERSION: ${{ inputs.version }}
+        run: python tools/release_version.py set "$PACKAGE_VERSION"
+
+      - name: Install build tooling
+        run: python -m pip install --upgrade build twine
+
+      - name: Build wheel and source distribution with offline manual
+        run: python -m build
+
+      - name: Validate distribution metadata
+        run: python -m twine check dist/*
+
+      - name: Upload Python packages for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: nidra-python-distributions
+          path: dist/*
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 30

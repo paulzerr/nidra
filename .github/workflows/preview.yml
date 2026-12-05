@@ -1,0 +1,76 @@
+name: NIDRA Preview
+run-name: Preview build from ${{ github.ref_name }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_version:
+        description: 'Optional target version (e.g. 0.2.5); defaults to pyproject.toml'
+        type: string
+        required: false
+        default: ''
+      publish_testpypi:
+        description: Publish the development package to TestPyPI
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Choose unique preview version
+        id: version
+        env:
+          PREVIEW_BASE_VERSION: ${{ inputs.base_version }}
+        run: |
+          version=$(python tools/release_version.py preview)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "### NIDRA preview $version" >> "$GITHUB_STEP_SUMMARY"
+          echo 'Download the Windows installer and Python packages from this run’s artifacts after the build completes.' >> "$GITHUB_STEP_SUMMARY"
+
+  installer:
+    needs: version
+    uses: ./.github/workflows/windows-installer.yml
+    with:
+      version: ${{ needs.version.outputs.version }}
+
+  package:
+    needs: version
+    uses: ./.github/workflows/python-package.yml
+    with:
+      version: ${{ needs.version.outputs.version }}
+
+  publish-testpypi:
+    name: Publish preview to TestPyPI
+    needs: [version, installer, package]
+    if: inputs.publish_testpypi
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: nidra-python-distributions
+          path: dist
+      - name: Publish to TestPyPI only
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          repository-url: https://test.pypi.org/legacy/
+          password: ${{ secrets.TEST_PYPI_API_TOKEN }}
+          skip-existing: true
+      - name: Link to test package
+        env:
+          PACKAGE_VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          echo "TestPyPI: https://test.pypi.org/project/NIDRA/$PACKAGE_VERSION/" >> "$GITHUB_STEP_SUMMARY"
