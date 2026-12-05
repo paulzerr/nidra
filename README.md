@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td width="200" valign="top"><img src="docs/logo.png" alt="NIDRA Logo" width="200"/></td>
+    <td width="200" valign="top"><img src="https://raw.githubusercontent.com/paulzerr/nidra-website/main/docs/logo.png" alt="NIDRA Logo" width="200"/></td>
     <td valign="top">
       <h2>NIDRA v0.2.4 - super simple sleep scoring</h2>
       An easy way to use powerful machine learning models to autoscore sleep recordings with excellent accuracy. No programming required, but Python endpoints are available. NIDRA can accurately score recordings from 2-channel EEG wearables such as ZMax (using ezscore-f models), as well as full PSG recordings (using U-Sleep 2.0 via sleepyland).
@@ -47,8 +47,8 @@ scorer.score()
   *   Runs on Windows, macOS, and Linux.
 
 
-<img src="docs/gui.png" alt="Screenshot of the NIDRA GUI" style="width: 98%; display: block; margin: 20px 0;">
-<img src="docs/dashboard.png" alt="Screenshot of the NIDRA dashboard" style="width: 98%; display: block; margin: 20px 0;">
+<img src="https://raw.githubusercontent.com/paulzerr/nidra-website/main/docs/gui.png" alt="Screenshot of the NIDRA GUI" style="width: 98%; display: block; margin: 20px 0;">
+<img src="https://raw.githubusercontent.com/paulzerr/nidra-website/main/docs/dashboard.png" alt="Screenshot of the NIDRA dashboard" style="width: 98%; display: block; margin: 20px 0;">
 
 ## How to cite NIDRA
 If you use NIDRA in your research, please cite both the NIDRA software itself and the paper for the specific model you used.

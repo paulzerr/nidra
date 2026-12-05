@@ -1,6 +1,27 @@
 from setuptools import setup
+from setuptools.command.build_py import build_py as _build_py
+from setuptools.command.sdist import sdist as _sdist
+from pathlib import Path
+import runpy
 import sys
 import platform
+
+
+def bundle_manual():
+    helper = runpy.run_path(str(Path(__file__).with_name("build_support.py")))
+    helper["ensure_manual"]()
+
+
+class build_py(_build_py):
+    def run(self):
+        bundle_manual()
+        super().run()
+
+
+class sdist(_sdist):
+    def run(self):
+        bundle_manual()
+        super().run()
 
 # Base dependencies from pyproject.toml
 install_requires = [
@@ -43,4 +64,5 @@ else:
 
 setup(
     install_requires=install_requires,
+    cmdclass={"build_py": build_py, "sdist": sdist},
 )

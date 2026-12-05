@@ -1,1 +1,3 @@
 include CHANGELOG.md
+include build_support.py manual_source.json
+recursive-include NIDRA/manual *

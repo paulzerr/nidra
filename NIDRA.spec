@@ -25,7 +25,7 @@ print(matplotlib_datas)
 # 2. Construct final lists for Analysis
 final_datas = [
     ('NIDRA/nidra_gui/neutralino', 'neutralino'),
-    ('docs', 'docs'),
+    ('NIDRA/manual', 'NIDRA/manual'),
     ('NIDRA/models', 'NIDRA/models'),
     ('examples', 'examples'),
 ] + mne_datas + matplotlib_datas
@@ -86,7 +86,7 @@ exe = EXE(
     codesign_identity=None,
     entitlements_file=None,
     manifest='NIDRA.manifest',
-    icon='docs/logo.ico',
+    icon='NIDRA/manual/logo.ico',
 )
 
 coll = COLLECT(

@@ -35,10 +35,10 @@ TEXTS = {
 # setup resource paths
 base_path, is_bundle = utils.get_app_dir()
 if is_bundle:
-    docs_path = base_path / 'docs'
+    docs_path = base_path / 'NIDRA' / 'manual'
     instance_relative = False
 else:
-    docs_path = importlib.resources.files('docs')
+    docs_path = importlib.resources.files('NIDRA').joinpath('manual')
     instance_relative = True
     base_path = Path(__file__).parent
 template_folder = str(base_path / 'neutralino' / 'resources' / 'templates')
