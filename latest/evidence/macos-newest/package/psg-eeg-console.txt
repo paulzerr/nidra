@@ -1,0 +1,20 @@
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /Users/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-PSG.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /Users/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-PSG.edf
+Channels selected for scoring: ['EEG Fpz-Cz']
+Predicting on group 1/1: ['EEG Fpz-Cz']
+Scoring complete. Making graph...
+>> SUCCESS: Finished scoring ST7011J0-PSG.edf in 11.69 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg-eeg
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 11.69 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg-eeg
+================================================================================

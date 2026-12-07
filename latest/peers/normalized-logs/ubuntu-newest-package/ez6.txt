@@ -1,0 +1,12 @@
+Starting new scoring process on python backend...
+The following 1 recordings will be scored:
+> <INPUT>/EEG_L.edf
+[1/1] Processing: <INPUT>/EEG_L.edf
+Using channel 'EEG L' from EEG_L.edf and 'EEG R' from EEG_R.edf
+Scoring complete. Making graph...
+>> SUCCESS: Finished scoring EEG_L.edf in <TIME> seconds.
+Results saved to: <OUTPUT>/Results ez6
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: <TIME> seconds.
+All results saved in: <OUTPUT>/Results ez6

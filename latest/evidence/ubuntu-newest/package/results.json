@@ -1,0 +1,224 @@
+{
+  "platform": "ubuntu-newest",
+  "name": "Ubuntu 26.04 \u00b7 x64",
+  "engine": "package",
+  "version": "0.2.4.dev47852722570001",
+  "commit": "7386b9a3c8667cf7a9de6ab93793c426a0b3a210",
+  "qa_commit": "46900178562da3bbe67df5e947bbab8c4e07ac1a",
+  "source_repository": "paulzerr/nidra",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "python": "3.11.18 (main, Oct 26 2026, 02:48:29) [GCC 15.2.0]",
+  "cases": {
+    "psg": {
+      "name": "PSG full night",
+      "status": "pass",
+      "images": [
+        "screenshots/psg-plot.png",
+        "screenshots/psg-gui.png"
+      ],
+      "metrics": {
+        "epochs": 1196,
+        "stage_agreement": 1.0,
+        "near_tie_disagreements": 0,
+        "max_probability_error": 8.635120392064266e-07,
+        "human": {
+          "epochs": 1092,
+          "accuracy": 0.7307692307692307,
+          "kappa": 0.6221937961963779,
+          "macro_f1": 0.6517396282112531,
+          "confusion_matrix": [
+            [
+              203,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              90,
+              9,
+              0,
+              0,
+              2
+            ],
+            [
+              71,
+              49,
+              388,
+              15,
+              6
+            ],
+            [
+              0,
+              1,
+              50,
+              83,
+              2
+            ],
+            [
+              5,
+              0,
+              2,
+              0,
+              115
+            ]
+          ]
+        }
+      },
+      "reason": "Outputs and reference comparison passed",
+      "seconds": 13.76
+    },
+    "psg-eeg": {
+      "name": "PSG EEG-only fallback",
+      "status": "pass",
+      "images": [
+        "screenshots/psg-eeg-plot.png",
+        "screenshots/psg-eeg-gui.png"
+      ],
+      "metrics": {
+        "epochs": 1196,
+        "stage_agreement": 1.0,
+        "near_tie_disagreements": 0,
+        "max_probability_error": 7.249298096256851e-07,
+        "human": {
+          "epochs": 1092,
+          "accuracy": 0.760989010989011,
+          "kappa": 0.6559687512070763,
+          "macro_f1": 0.6729117730472448,
+          "confusion_matrix": [
+            [
+              195,
+              0,
+              7,
+              0,
+              2
+            ],
+            [
+              85,
+              12,
+              2,
+              0,
+              2
+            ],
+            [
+              64,
+              17,
+              428,
+              16,
+              4
+            ],
+            [
+              0,
+              0,
+              52,
+              84,
+              0
+            ],
+            [
+              4,
+              0,
+              6,
+              0,
+              112
+            ]
+          ]
+        }
+      },
+      "reason": "Outputs and reference comparison passed",
+      "seconds": 6.56
+    },
+    "ez6": {
+      "name": "Forehead ez6 full night",
+      "status": "pass",
+      "images": [
+        "screenshots/ez6-plot.png",
+        "screenshots/ez6-gui.png"
+      ],
+      "metrics": {
+        "epochs": 802,
+        "stage_agreement": 1.0,
+        "near_tie_disagreements": 0,
+        "max_probability_error": 7.039966583022306e-07
+      },
+      "reason": "Outputs and reference comparison passed",
+      "seconds": 4.65
+    },
+    "ez6moe": {
+      "name": "Forehead ez6moe full night",
+      "status": "pass",
+      "images": [
+        "screenshots/ez6moe-plot.png",
+        "screenshots/ez6moe-gui.png"
+      ],
+      "metrics": {
+        "epochs": 802,
+        "stage_agreement": 1.0,
+        "near_tie_disagreements": 0,
+        "max_probability_error": 6.033210754319285e-07
+      },
+      "reason": "Outputs and reference comparison passed",
+      "seconds": 20.17
+    },
+    "short": {
+      "name": "Forehead 50 epochs",
+      "status": "pass",
+      "images": [
+        "screenshots/short-plot.png",
+        "screenshots/short-gui.png"
+      ],
+      "metrics": {
+        "epochs": 50,
+        "stage_agreement": 1.0,
+        "near_tie_disagreements": 0,
+        "max_probability_error": 4.998054504712357e-07
+      },
+      "reason": "Outputs and reference comparison passed",
+      "seconds": 2.69
+    },
+    "boundary": {
+      "name": "Forehead 100 epochs",
+      "status": "pass",
+      "images": [
+        "screenshots/boundary-plot.png",
+        "screenshots/boundary-gui.png"
+      ],
+      "metrics": {
+        "epochs": 100,
+        "stage_agreement": 1.0,
+        "near_tie_disagreements": 0,
+        "max_probability_error": 4.990865159779854e-07
+      },
+      "reason": "Outputs and reference comparison passed",
+      "seconds": 2.17
+    },
+    "tail": {
+      "name": "Forehead 101 epochs",
+      "status": "pass",
+      "images": [
+        "screenshots/tail-plot.png",
+        "screenshots/tail-gui.png"
+      ],
+      "metrics": {
+        "epochs": 101,
+        "stage_agreement": 1.0,
+        "near_tie_disagreements": 0,
+        "max_probability_error": 4.997787475535809e-07
+      },
+      "reason": "Outputs and reference comparison passed",
+      "seconds": 4.16
+    },
+    "help": {
+      "status": "pass",
+      "reason": "Help and local assets work with external requests blocked",
+      "images": [
+        "screenshots/offline-help.png"
+      ]
+    }
+  },
+  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852722570",
+  "install": {
+    "status": "pass",
+    "reason": "Installed artifact launched successfully"
+  },
+  "installed_from": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/NIDRA/__init__.py"
+}

@@ -1,0 +1,12 @@
+Starting new scoring process on python backend...
+The following 1 recordings will be scored:
+> <INPUT>/forehead-101.edf
+[1/1] Processing: <INPUT>/forehead-101.edf
+Channels selected for scoring: ['EEG left', 'EEG right']
+Scoring complete. Making graph...
+>> SUCCESS: Finished scoring forehead-101.edf in <TIME> seconds.
+Results saved to: <OUTPUT>/Results tail
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: <TIME> seconds.
+All results saved in: <OUTPUT>/Results tail

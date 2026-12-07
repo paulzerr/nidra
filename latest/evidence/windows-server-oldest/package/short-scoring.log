@@ -1,0 +1,21 @@
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > D:\a\nidra\nidra\.qa\cache\fixtures\forehead-50.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: D:\a\nidra\nidra\.qa\cache\fixtures\forehead-50.edf
+Channels selected for scoring: ['EEG left', 'EEG right']
+Scoring complete. Making graph...
+>> SUCCESS: Finished scoring forehead-50.edf in 2.64 seconds.
+   Results saved to: C:\Users\RUNNER~1\AppData\Local\Temp\NIDRA QA u9a4l182\Results short
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 2.64 seconds.
+All results saved in: C:\Users\RUNNER~1\AppData\Local\Temp\NIDRA QA u9a4l182\Results short
+================================================================================

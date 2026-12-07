@@ -1,0 +1,21 @@
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf
+Using channel 'EEG L' from EEG_L.edf and 'EEG R' from EEG_R.edf
+Scoring complete. Making graph...
+>> SUCCESS: Finished scoring EEG_L.edf in 55.31 seconds.
+   Results saved to: /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/NIDRA QA s3g7ykv3/Results ez6moe
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 55.31 seconds.
+All results saved in: /var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/NIDRA QA s3g7ykv3/Results ez6moe
+================================================================================

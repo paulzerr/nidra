@@ -1,11 +1,6 @@
 # NIDRA tests
 
-> Historical successful run copied from `nidra-qa`; no new tests were run for this setup.
-> This run predates retained CSV/DOM captures and automatic peer comparisons.
-> The next NIDRA push, preview or version-tag run replaces this report with its own results.
-
-
-0.2.4.dev47551075866001 · b55e0c4b · 05 Dec 2026 18:21 UTC · [Actions run](https://github.com/paulzerr/nidra-qa/actions/runs/47551075866)
+0.2.4.dev47852722570001 · 7386b9a3 · 07 Dec 2026 15:35 UTC · [Actions run](https://github.com/paulzerr/nidra/actions/runs/47852722570)
 
 | Platform / build | Install | PSG | EEG only | ez6 | ez6moe | Short / boundary / tail | Help |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -23,3 +18,19 @@
 🟢 Passed · 🔴 Failed · ⚪ Not run. Click a result for its screenshot folder.
 
 PSG checks include human labels; forehead checks use frozen v0.2.3 regression outputs. Windows 11 uses x64 emulation on ARM64. Native installer-dialog clicking is not covered.
+
+## Cross-platform checks
+
+🔴 Failed or incomplete
+
+| Case | Console logs | GUI visible | Console visible | Figure present | Displayed text | Stage/probability CSVs |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| psg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🔴 36/45 · 9 failed |
+| psg-eeg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🔴 36/45 · 9 failed |
+| ez6 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
+| ez6moe | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
+| short | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
+| boundary | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
+| tail | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
+
+[Pair details and normalized logs](latest/peers/README.md) · [Retained evidence](latest/evidence)

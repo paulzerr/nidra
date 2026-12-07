@@ -1,0 +1,267 @@
+Starting Flask server...
+-------------------------- System Information --------------------------
+OS: Linux-6.8.0-1073-azure-x86_64-with-glibc2.35
+Python Version: 3.11.18 (main, Oct 26 2026, 02:48:47) [GCC 11.4.0]
+Python Environment: /opt/hostedtoolcache/Python/3.11.18/x64
+Running Directory: /tmp/NIDRA QA it97w58j
+Log File: /tmp/nidra_logs/nidra_session_20261207_152742.log
+User Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36
+--------------------------------------------------------------------------
+
+
+================================================================================
+Welcome to NIDRA, the easy-to-use sleep autoscorer.
+Select your sleep recordings to begin.
+To shutdown NIDRA, simply close this window or tab.
+================================================================================
+
+All models found in: /home/runner/.local/share/NIDRA/models
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /home/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-PSG.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /home/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-PSG.edf
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/NIDRA/psg_scorer.py:90: RuntimeWarning: Channels contain different highpass filters. Highest filter setting will be stored.
+  self.raw = mne.io.read_raw_edf(self.input, preload=False, verbose=False, stim_channel=None)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/NIDRA/psg_scorer.py:90: RuntimeWarning: Channels contain different lowpass filters. Lowest filter setting will be stored.
+  self.raw = mne.io.read_raw_edf(self.input, preload=False, verbose=False, stim_channel=None)
+Loading data...
+Data loaded from /home/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-PSG.edf...
+Channels selected for scoring: ['EEG Fpz-Cz', 'EOG horizontal', 'EEG Pz-Oz']
+Found 2 channel groups.
+Reading 0 ... 3589999  =      0.000 ... 35899.990 secs...
+[0;93m2026-12-07 15:27:46.776713574 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776764428 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776772731 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776779480 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776787152 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776795304 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776802524 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776809384 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776815984 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776836854 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776844305 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:46.776851666 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+EOG channel(s) found, loading model u-sleep-nsrr-2024.onnx...
+Model loaded: '/home/runner/.local/share/NIDRA/models/u-sleep-nsrr-2024.onnx'
+Prediction started.
+Predicting on group 1/2: ['EEG Fpz-Cz', 'EOG horizontal']
+Predicting on group 2/2: ['EEG Pz-Oz', 'EOG horizontal']
+Prediction successful.
+Sleep stages saved to: '/tmp/NIDRA QA it97w58j/Results psg/psg_ST7011J0-PSG_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/tmp/NIDRA QA it97w58j/Results psg/psg_ST7011J0-PSG_hypnodensity.csv'
+Scoring complete. Making graph...
+Figure saved to /tmp/NIDRA QA it97w58j/Results psg/psg_ST7011J0-PSG_figure.png
+>> SUCCESS: Finished scoring ST7011J0-PSG.edf in 11.70 seconds.
+   Results saved to: /tmp/NIDRA QA it97w58j/Results psg
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 11.70 seconds.
+All results saved in: /tmp/NIDRA QA it97w58j/Results psg
+================================================================================
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/NIDRA/nidra_gui/app.py:412: RuntimeWarning: Channels contain different highpass filters. Highest filter setting will be stored.
+  raw = mne.io.read_raw_edf(first_file, preload=False, verbose=False)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/NIDRA/nidra_gui/app.py:412: RuntimeWarning: Channels contain different lowpass filters. Lowest filter setting will be stored.
+  raw = mne.io.read_raw_edf(first_file, preload=False, verbose=False)
+Manually selected channels: EEG Fpz-Cz
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /home/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-PSG.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /home/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-PSG.edf
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/NIDRA/psg_scorer.py:90: RuntimeWarning: Channels contain different highpass filters. Highest filter setting will be stored.
+  self.raw = mne.io.read_raw_edf(self.input, preload=False, verbose=False, stim_channel=None)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/NIDRA/psg_scorer.py:90: RuntimeWarning: Channels contain different lowpass filters. Lowest filter setting will be stored.
+  self.raw = mne.io.read_raw_edf(self.input, preload=False, verbose=False, stim_channel=None)
+Loading data...
+Data loaded from /home/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-PSG.edf...
+Channels selected for scoring: ['EEG Fpz-Cz']
+Found 1 channel groups.
+Reading 0 ... 3589999  =      0.000 ... 35899.990 secs...
+[0;93m2026-12-07 15:27:58.796398372 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796441936 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796450569 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796467464 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796475536 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796483467 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796491148 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796498379 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796505490 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796513261 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796520502 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+[0;93m2026-12-07 15:27:58.796527752 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute[m
+No EOG channels found, loading EEG-only model: u-sleep-nsrr-2024_eeg.onnx
+Model loaded: '/home/runner/.local/share/NIDRA/models/u-sleep-nsrr-2024_eeg.onnx'
+Prediction started.
+Predicting on group 1/1: ['EEG Fpz-Cz']
+Prediction successful.
+Sleep stages saved to: '/tmp/NIDRA QA it97w58j/Results psg-eeg/psg_ST7011J0-PSG_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/tmp/NIDRA QA it97w58j/Results psg-eeg/psg_ST7011J0-PSG_hypnodensity.csv'
+Scoring complete. Making graph...
+Figure saved to /tmp/NIDRA QA it97w58j/Results psg-eeg/psg_ST7011J0-PSG_figure.png
+>> SUCCESS: Finished scoring ST7011J0-PSG.edf in 5.95 seconds.
+   Results saved to: /tmp/NIDRA QA it97w58j/Results psg-eeg
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 5.95 seconds.
+All results saved in: /tmp/NIDRA QA it97w58j/Results psg-eeg
+================================================================================
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf
+Model loaded: '/home/runner/.local/share/NIDRA/models/ez6.onnx'
+Loading data...
+Using channel 'EEG L' from EEG_L.edf and 'EEG R' from EEG_R.edf
+Loading data from: '/home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf'
+Prediction started...
+Prediction successful.
+Sleep stages saved to: '/tmp/NIDRA QA it97w58j/Results ez6/forehead_EEG_L_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/tmp/NIDRA QA it97w58j/Results ez6/forehead_EEG_L_hypnodensity.csv'
+Scoring complete. Making graph...
+Figure saved to /tmp/NIDRA QA it97w58j/Results ez6/forehead_EEG_L_graph.png
+>> SUCCESS: Finished scoring EEG_L.edf in 4.16 seconds.
+   Results saved to: /tmp/NIDRA QA it97w58j/Results ez6
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 4.16 seconds.
+All results saved in: /tmp/NIDRA QA it97w58j/Results ez6
+================================================================================
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf
+Model loaded: '/home/runner/.local/share/NIDRA/models/ez6moe.onnx'
+Loading data...
+Using channel 'EEG L' from EEG_L.edf and 'EEG R' from EEG_R.edf
+Loading data from: '/home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf'
+Prediction started...
+Prediction successful.
+Sleep stages saved to: '/tmp/NIDRA QA it97w58j/Results ez6moe/forehead_EEG_L_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/tmp/NIDRA QA it97w58j/Results ez6moe/forehead_EEG_L_hypnodensity.csv'
+Scoring complete. Making graph...
+Figure saved to /tmp/NIDRA QA it97w58j/Results ez6moe/forehead_EEG_L_graph.png
+>> SUCCESS: Finished scoring EEG_L.edf in 18.45 seconds.
+   Results saved to: /tmp/NIDRA QA it97w58j/Results ez6moe
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 18.45 seconds.
+All results saved in: /tmp/NIDRA QA it97w58j/Results ez6moe
+================================================================================
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-50.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-50.edf
+Model loaded: '/home/runner/.local/share/NIDRA/models/ez6moe.onnx'
+Loading data...
+Channels selected for scoring: ['EEG left', 'EEG right']
+Loading data from: '/home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-50.edf'
+Prediction started...
+Prediction successful.
+Sleep stages saved to: '/tmp/NIDRA QA it97w58j/Results short/fixtures_forehead-50_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/tmp/NIDRA QA it97w58j/Results short/fixtures_forehead-50_hypnodensity.csv'
+Scoring complete. Making graph...
+Figure saved to /tmp/NIDRA QA it97w58j/Results short/fixtures_forehead-50_graph.png
+>> SUCCESS: Finished scoring forehead-50.edf in 2.14 seconds.
+   Results saved to: /tmp/NIDRA QA it97w58j/Results short
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 2.14 seconds.
+All results saved in: /tmp/NIDRA QA it97w58j/Results short
+================================================================================
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-100.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-100.edf
+Model loaded: '/home/runner/.local/share/NIDRA/models/ez6.onnx'
+Loading data...
+Channels selected for scoring: ['EEG left', 'EEG right']
+Loading data from: '/home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-100.edf'
+Prediction started...
+Prediction successful.
+Sleep stages saved to: '/tmp/NIDRA QA it97w58j/Results boundary/fixtures_forehead-100_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/tmp/NIDRA QA it97w58j/Results boundary/fixtures_forehead-100_hypnodensity.csv'
+Scoring complete. Making graph...
+Figure saved to /tmp/NIDRA QA it97w58j/Results boundary/fixtures_forehead-100_graph.png
+>> SUCCESS: Finished scoring forehead-100.edf in 0.75 seconds.
+   Results saved to: /tmp/NIDRA QA it97w58j/Results boundary
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 0.75 seconds.
+All results saved in: /tmp/NIDRA QA it97w58j/Results boundary
+================================================================================
+
+================================================================================
+Starting new scoring process on python backend...
+================================================================================
+The following 1 recordings will be scored:
+  > /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-101.edf
+
+--------------------------------------------------------------------------------
+[1/1] Processing: /home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-101.edf
+Model loaded: '/home/runner/.local/share/NIDRA/models/ez6moe.onnx'
+Loading data...
+Channels selected for scoring: ['EEG left', 'EEG right']
+Loading data from: '/home/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-101.edf'
+Prediction started...
+Prediction successful.
+Sleep stages saved to: '/tmp/NIDRA QA it97w58j/Results tail/fixtures_forehead-101_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/tmp/NIDRA QA it97w58j/Results tail/fixtures_forehead-101_hypnodensity.csv'
+Scoring complete. Making graph...
+Figure saved to /tmp/NIDRA QA it97w58j/Results tail/fixtures_forehead-101_graph.png
+>> SUCCESS: Finished scoring forehead-101.edf in 2.97 seconds.
+   Results saved to: /tmp/NIDRA QA it97w58j/Results tail
+--------------------------------------------------------------------------------
+
+================================================================================
+PROCESSING COMPLETE
+1 of 1 recording(s) processed successfully.
+Total execution time: 2.97 seconds.
+All results saved in: /tmp/NIDRA QA it97w58j/Results tail
+================================================================================
