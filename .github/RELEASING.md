@@ -59,3 +59,13 @@ Only the tag workflow creates the GitHub release and publishes to production
 PyPI. It uses the same builds as the preview, with the final version. After a
 successful release, update the download label in the separate website repository.
 Publishing or pushing the application repository does not update that label.
+
+## Resume an upload after PyPI maintenance
+
+If the release's only failed job is the PyPI publisher, run **Resume PyPI
+publication after maintenance**, entering that release's run ID. It waits up to
+5.5 hours for PyPI's official status to reopen uploads, saves the original run/job
+state and exact retry request, and retries only the publisher using its original
+QA-verified artifacts. It does not rebuild, rerun QA, recreate the GitHub release
+or change the version/tag. A longer outage leaves the helper failed for explicit
+review; it has no recurring schedule.

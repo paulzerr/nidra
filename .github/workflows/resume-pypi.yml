@@ -1,0 +1,45 @@
+name: Resume PyPI publication after maintenance
+run-name: Resume PyPI from release run ${{ inputs.release_run_id }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_run_id:
+        description: Release run whose only failure was the PyPI publisher
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  wait-and-retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    concurrency:
+      group: pypi-retry-${{ inputs.release_run_id }}
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_RUN_ID: ${{ inputs.release_run_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Wait for service recovery and save exact original state
+        id: prepare
+        run: python -u tools/prepare_pypi_retry.py
+      - name: Retain the before snapshot and exact request before retrying
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pypi-retry-audit
+          path: .qa/pypi-retry-audit
+          include-hidden-files: true
+          retention-days: 7
+      - name: Retry only the failed publisher using its original artifacts
+        env:
+          RETRY_ENDPOINT: ${{ steps.prepare.outputs.endpoint }}
+        run: gh api --method POST "$RETRY_ENDPOINT" --input .qa/pypi-retry-audit/request.json
