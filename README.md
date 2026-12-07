@@ -1,5 +1,10 @@
 # NIDRA tests
 
+> Historical successful run copied from `nidra-qa`; no new tests were run for this setup.
+> This run predates retained CSV/DOM captures and automatic peer comparisons.
+> The next NIDRA push, preview or version-tag run replaces this report with its own results.
+
+
 0.2.4.dev47551075866001 · b55e0c4b · 05 Dec 2026 18:21 UTC · [Actions run](https://github.com/paulzerr/nidra-qa/actions/runs/47551075866)
 
 | Platform / build | Install | PSG | EEG only | ez6 | ez6moe | Short / boundary / tail | Help |
