@@ -6,25 +6,23 @@ Use **Actions → NIDRA Preview → Run workflow** to build review artifacts wit
 publishing to TestPyPI or production PyPI. The optional `base_version` input
 selects a development version without changing repository metadata.
 
-Full installed-artifact checks and cross-OS comparisons run in the private
-[`paulzerr/nidra-qa`](https://github.com/paulzerr/nidra-qa) repository. Its hourly
-watcher notices public branch-head changes, version tags and manual preview
-requests, then builds/tests that exact commit. For immediate testing, use the
-private repository's **NIDRA Private QA → Run workflow**, with `source_ref` set to
-a branch, tag or exact SHA. No private-repository credential is stored here.
+Branch pushes and manual previews run the full seven-platform matrix immediately,
+using the commit-pinned public `paulzerr/nidra-qa` reusable workflow and the wheel
+and installer built by this same run. No TestPyPI upload is performed. View the
+[report and screenshots](https://github.com/paulzerr/nidra/tree/qa-results) without
+downloading artifacts. The initial copy is the historical successful run; a new
+run publishes its own exact source SHA and results.
 
-The [private report](https://github.com/paulzerr/nidra-qa/tree/results) includes
-installed wheel/Windows extractor results, screenshots, normalized console-log
-comparisons, GUI/console/figure visibility, displayed console text and direct
-stage/probability CSV comparisons across OS peers. Missing evidence or a mismatch
-fails QA; the diagnostic report is still published. Raw CSVs and logs stay in the
-private report repository, so no artifact download is needed for review.
+The report includes installed wheel/Windows extractor results, normalized console
+logs, GUI/console/figure presence, displayed console text and direct stage and
+probability CSV comparisons across OS peers. Missing evidence or a mismatch fails
+QA, while the diagnostic report is still published. Logs, CSVs and screenshots
+are public. A source push does not bump the version or publish a release.
 
-The watcher normally responds within an hour; GitHub can delay schedules. Multiple
-pushes in an interval test the latest head per branch. It does not synchronously
-block the public production tag workflow: verify the private report passed for
-your candidate SHA before publishing its tag. No version bump or tag is needed
-to test a candidate.
+Version tags run the same QA on the final-version artifacts. GitHub release and
+production PyPI publication wait for QA to pass. Update the QA commit pins in both
+`preview.yml` and `build.yml` when adopting a new QA infrastructure revision.
+There is no hourly watcher or stored cross-repository credential.
 
 ## Maintain the manual
 

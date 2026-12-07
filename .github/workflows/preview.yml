@@ -1,7 +1,9 @@
 name: NIDRA Preview
-run-name: Preview build from ${{ github.ref_name }}
+run-name: Build and QA from ${{ github.ref_name }}
 
 on:
+  push:
+    branches: ['**', '!qa-results']
   workflow_dispatch:
     inputs:
       base_version:
@@ -32,7 +34,7 @@ jobs:
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "### NIDRA preview $version" >> "$GITHUB_STEP_SUMMARY"
           echo 'Download the Windows installer and Python packages from this run’s artifacts after the build completes.' >> "$GITHUB_STEP_SUMMARY"
-          echo 'Full cross-platform checks are queued by the hourly private QA watcher. View the source-matched report at https://github.com/paulzerr/nidra-qa/tree/results or run private QA immediately for this commit.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'The full cross-platform matrix and peer comparisons run here. View the report at https://github.com/paulzerr/nidra/tree/qa-results after publication.' >> "$GITHUB_STEP_SUMMARY"
 
   installer:
     needs: version
@@ -45,3 +47,14 @@ jobs:
     uses: ./.github/workflows/python-package.yml
     with:
       version: ${{ needs.version.outputs.version }}
+
+  qa:
+    needs: [version, installer, package]
+    if: always() && !cancelled() && needs.version.result == 'success'
+    permissions:
+      contents: write
+    uses: paulzerr/nidra-qa/.github/workflows/qa.yml@46900178562da3bbe67df5e947bbab8c4e07ac1a
+    with:
+      version: ${{ needs.version.outputs.version }}
+      source_sha: ${{ github.sha }}
+      qa_ref: 46900178562da3bbe67df5e947bbab8c4e07ac1a
