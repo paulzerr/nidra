@@ -9,11 +9,6 @@ on:
         type: string
         required: false
         default: ''
-      publish_testpypi:
-        description: Publish the development package to TestPyPI
-        type: boolean
-        required: false
-        default: true
 
 permissions:
   contents: read
@@ -37,6 +32,7 @@ jobs:
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "### NIDRA preview $version" >> "$GITHUB_STEP_SUMMARY"
           echo 'Download the Windows installer and Python packages from this run’s artifacts after the build completes.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Full cross-platform checks are queued by the hourly private QA watcher. View the source-matched report at https://github.com/paulzerr/nidra-qa/tree/results or run private QA immediately for this commit.' >> "$GITHUB_STEP_SUMMARY"
 
   installer:
     needs: version
@@ -49,28 +45,3 @@ jobs:
     uses: ./.github/workflows/python-package.yml
     with:
       version: ${{ needs.version.outputs.version }}
-
-  publish-testpypi:
-    name: Publish preview to TestPyPI
-    needs: [version, installer, package]
-    if: inputs.publish_testpypi
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      id-token: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: nidra-python-distributions
-          path: dist
-      - name: Publish to TestPyPI only
-        uses: pypa/gh-action-pypi-publish@release/v1
-        with:
-          repository-url: https://test.pypi.org/legacy/
-          password: ${{ secrets.TEST_PYPI_API_TOKEN }}
-          skip-existing: true
-      - name: Link to test package
-        env:
-          PACKAGE_VERSION: ${{ needs.version.outputs.version }}
-        run: |
-          echo "TestPyPI: https://test.pypi.org/project/NIDRA/$PACKAGE_VERSION/" >> "$GITHUB_STEP_SUMMARY"

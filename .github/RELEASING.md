@@ -2,51 +2,29 @@
 
 ## Verify a build before releasing
 
-Once these workflows are on the default branch, open **Actions → NIDRA Preview →
-Run workflow**. Select the branch to test. Leave `base_version` empty to use the
-version in `pyproject.toml`, or enter the intended next version (for example,
-`0.2.5`) without editing that file. Leave **Publish the development package to
-TestPyPI** enabled to test package installation too.
+Use **Actions → NIDRA Preview → Run workflow** to build review artifacts without
+publishing to TestPyPI or production PyPI. The optional `base_version` input
+selects a development version without changing repository metadata.
 
-The workflow assigns a unique version such as `0.2.4.dev123001` using the run ID
-and retry number. It changes the version only inside the CI checkout; it does
-not commit, tag, change the public website, create a GitHub release, or publish
-to production PyPI.
+Full installed-artifact checks and cross-OS comparisons run in the private
+[`paulzerr/nidra-qa`](https://github.com/paulzerr/nidra-qa) repository. Its hourly
+watcher notices public branch-head changes, version tags and manual preview
+requests, then builds/tests that exact commit. For immediate testing, use the
+private repository's **NIDRA Private QA → Run workflow**, with `source_ref` set to
+a branch, tag or exact SHA. No private-repository credential is stored here.
 
-Use **Run workflow** again or **Re-run all jobs** for a new preview version.
-Re-running only failed jobs reuses the successful jobs' version and artifacts;
-TestPyPI uploads skip files already published by a partially successful upload.
+The [private report](https://github.com/paulzerr/nidra-qa/tree/results) includes
+installed wheel/Windows extractor results, screenshots, normalized console-log
+comparisons, GUI/console/figure visibility, displayed console text and direct
+stage/probability CSV comparisons across OS peers. Missing evidence or a mismatch
+fails QA; the diagnostic report is still published. Raw CSVs and logs stay in the
+private report repository, so no artifact download is needed for review.
 
-The preview and release workflows share the same installer and package build
-workflows, including the pinned offline manual. After completion, download:
-
-- `nidra-windows-installer`: the Windows self-extracting installer, with models
-  and example data, available for 30 days.
-- `nidra-python-distributions`: the wheel and source distribution, also retained
-  for 30 days.
-
-TestPyPI publication uses the existing `TEST_PYPI_API_TOKEN` repository secret.
-It runs only after both builds succeed. The token must have permission to publish
-the `NIDRA` project on **TestPyPI**. If it expires, replace that secret with a
-TestPyPI token; never use a production PyPI token. You can turn publication off
-and still download both artifacts.
-
-To test the package, create a fresh virtual environment. Download the exact
-preview wheel from TestPyPI, then install it with dependencies from normal PyPI:
-
-```bash
-python -m venv nidra-preview
-# Activate nidra-preview using the command appropriate for your platform.
-python -m pip download --no-deps --only-binary=:all: --index-url https://test.pypi.org/simple/ "NIDRA==0.2.4.dev123001" --dest preview-wheel
-python -m pip install preview-wheel/nidra-0.2.4.dev123001-py3-none-any.whl
-nidra
-```
-
-Replace the example version with the one shown in the workflow summary. Check
-the GUI, a short forehead recording, an ordinary full night and **Open help &
-manual** with the network disconnected. Python installations still download
-model weights on first use; the manual is already bundled. Windows is the
-existing standalone installer target; macOS and Linux use the Python package.
+The watcher normally responds within an hour; GitHub can delay schedules. Multiple
+pushes in an interval test the latest head per branch. It does not synchronously
+block the public production tag workflow: verify the private report passed for
+your candidate SHA before publishing its tag. No version bump or tag is needed
+to test a candidate.
 
 ## Maintain the manual
 

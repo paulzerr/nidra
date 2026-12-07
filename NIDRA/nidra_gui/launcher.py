@@ -74,7 +74,7 @@ def main():
         pass
 
     # start the flask server in its own process
-    port = find_free_port()
+    port = int(os.environ['NIDRA_PORT']) if os.environ.get('NIDRA_PORT') else find_free_port()
     server = ServerWrapper(nidra_app.app, port)
     server.start()
 
@@ -84,7 +84,8 @@ def main():
         # --- Browser-based GUI Logic ---
         url = f"http://127.0.0.1:{port}"
         time.sleep(1)
-        webbrowser.open(url)
+        if os.environ.get('NIDRA_NO_BROWSER') != '1':
+            webbrowser.open(url)
         try:
             server.join()
         except KeyboardInterrupt:
