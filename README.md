@@ -31,7 +31,7 @@ scorer.score()
 
 [Release notes](https://github.com/paulzerr/nidra/blob/master/CHANGELOG.md)
 
-For maintainers: [preview builds, releases and the bundled manual](.github/RELEASING.md).
+For maintainers: [preview builds, releases and the bundled manual](https://github.com/paulzerr/nidra/blob/master/.github/RELEASING.md).
 
 
 ## Features

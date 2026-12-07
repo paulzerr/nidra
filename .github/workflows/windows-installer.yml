@@ -55,6 +55,7 @@ jobs:
 
       - name: Ensure models and example data are present
         run: |
+          $ProgressPreference = 'SilentlyContinue'
           New-Item -ItemType Directory -Force -Path NIDRA/models | Out-Null
           New-Item -ItemType Directory -Force -Path examples/test_data_zmax | Out-Null
           $models = @('ez6.onnx', 'ez6moe.onnx', 'u-sleep-nsrr-2024.onnx', 'u-sleep-nsrr-2024_eeg.onnx')
