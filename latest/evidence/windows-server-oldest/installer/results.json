@@ -2,7 +2,7 @@
   "platform": "windows-server-oldest",
   "name": "Windows Server 2022 \u00b7 x64",
   "engine": "installer",
-  "version": "0.2.4.dev47852722570001",
+  "version": "0.2.4",
   "commit": "7386b9a3c8667cf7a9de6ab93793c426a0b3a210",
   "qa_commit": "46900178562da3bbe67df5e947bbab8c4e07ac1a",
   "source_repository": "paulzerr/nidra",
@@ -20,7 +20,7 @@
         "epochs": 1196,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 4.010070800808396e-06,
+        "max_probability_error": 6.294044494647988e-06,
         "human": {
           "epochs": 1092,
           "accuracy": 0.7307692307692307,
@@ -66,7 +66,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 20.95
+      "seconds": 21.95
     },
     "psg-eeg": {
       "name": "PSG EEG-only fallback",
@@ -79,7 +79,7 @@
         "epochs": 1196,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 1.0998954772523106e-06,
+        "max_probability_error": 1.506891250613318e-06,
         "human": {
           "epochs": 1092,
           "accuracy": 0.760989010989011,
@@ -125,7 +125,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 10.91
+      "seconds": 10.94
     },
     "ez6": {
       "name": "Forehead ez6 full night",
@@ -138,10 +138,10 @@
         "epochs": 802,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 6.876029968738706e-07
+        "max_probability_error": 6.623573303166097e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 6.17
+      "seconds": 6.16
     },
     "ez6moe": {
       "name": "Forehead ez6moe full night",
@@ -154,10 +154,10 @@
         "epochs": 802,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 6.086540221827974e-07
+        "max_probability_error": 6.033210754319285e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 18.17
+      "seconds": 22.84
     },
     "short": {
       "name": "Forehead 50 epochs",
@@ -170,7 +170,7 @@
         "epochs": 50,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 5.0019454955752e-07
+        "max_probability_error": 5.174751281922241e-07
       },
       "reason": "Outputs and reference comparison passed",
       "seconds": 4.16
@@ -186,7 +186,7 @@
         "epochs": 100,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 5.603981018120763e-07
+        "max_probability_error": 6.716079712365541e-07
       },
       "reason": "Outputs and reference comparison passed",
       "seconds": 2.17
@@ -202,10 +202,10 @@
         "epochs": 101,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 5.361099243428313e-07
+        "max_probability_error": 5.262069702194339e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 4.5
+      "seconds": 6.17
     },
     "help": {
       "status": "pass",
@@ -215,7 +215,7 @@
       ]
     }
   },
-  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852722570",
+  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852724660",
   "install": {
     "status": "pass",
     "reason": "Installed artifact launched successfully"

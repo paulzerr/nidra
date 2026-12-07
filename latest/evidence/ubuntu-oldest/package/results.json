@@ -2,7 +2,7 @@
   "platform": "ubuntu-oldest",
   "name": "Ubuntu 22.04 \u00b7 x64",
   "engine": "package",
-  "version": "0.2.4.dev47852722570001",
+  "version": "0.2.4",
   "commit": "7386b9a3c8667cf7a9de6ab93793c426a0b3a210",
   "qa_commit": "46900178562da3bbe67df5e947bbab8c4e07ac1a",
   "source_repository": "paulzerr/nidra",
@@ -20,7 +20,7 @@
         "epochs": 1196,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 8.635120392064266e-07,
+        "max_probability_error": 4.010070800808396e-06,
         "human": {
           "epochs": 1092,
           "accuracy": 0.7307692307692307,
@@ -66,7 +66,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 13.78
+      "seconds": 17.06
     },
     "psg-eeg": {
       "name": "PSG EEG-only fallback",
@@ -79,7 +79,7 @@
         "epochs": 1196,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 7.249298096256851e-07,
+        "max_probability_error": 1.0582885742183024e-06,
         "human": {
           "epochs": 1092,
           "accuracy": 0.760989010989011,
@@ -125,7 +125,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 6.59
+      "seconds": 8.37
     },
     "ez6": {
       "name": "Forehead ez6 full night",
@@ -138,10 +138,10 @@
         "epochs": 802,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 7.039966583022306e-07
+        "max_probability_error": 7.871665954617413e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 6.17
+      "seconds": 6.18
     },
     "ez6moe": {
       "name": "Forehead ez6moe full night",
@@ -154,10 +154,10 @@
         "epochs": 802,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 6.033210754319285e-07
+        "max_probability_error": 6.113281250108571e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 20.15
+      "seconds": 22.52
     },
     "short": {
       "name": "Forehead 50 epochs",
@@ -170,10 +170,10 @@
         "epochs": 50,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 4.998054504712357e-07
+        "max_probability_error": 5.174751281922241e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 4.17
+      "seconds": 4.18
     },
     "boundary": {
       "name": "Forehead 100 epochs",
@@ -186,10 +186,10 @@
         "epochs": 100,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 4.990865159779854e-07
+        "max_probability_error": 5.203857421642866e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 2.17
+      "seconds": 2.18
     },
     "tail": {
       "name": "Forehead 101 epochs",
@@ -202,10 +202,10 @@
         "epochs": 101,
         "stage_agreement": 1.0,
         "near_tie_disagreements": 0,
-        "max_probability_error": 4.997787475535809e-07
+        "max_probability_error": 5.361099243428313e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 4.18
+      "seconds": 4.95
     },
     "help": {
       "status": "pass",
@@ -215,7 +215,7 @@
       ]
     }
   },
-  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852722570",
+  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852724660",
   "install": {
     "status": "pass",
     "reason": "Installed artifact launched successfully"

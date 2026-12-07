@@ -6,8 +6,8 @@ Every matching case is compared across all OS/build pairs. No approved screensho
 
 | Case | Console logs | GUI visible | Console visible | Figure present | Displayed text | Stage/probability CSVs |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| psg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🔴 36/45 · 9 failed |
-| psg-eeg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🔴 36/45 · 9 failed |
+| psg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
+| psg-eeg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
 | ez6 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
 | ez6moe | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
 | short | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |

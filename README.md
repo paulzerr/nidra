@@ -1,6 +1,6 @@
 # NIDRA tests
 
-0.2.4.dev47852722570001 · 7386b9a3 · 07 Dec 2026 15:35 UTC · [Actions run](https://github.com/paulzerr/nidra/actions/runs/47852722570)
+0.2.4 · 7386b9a3 · 07 Dec 2026 15:35 UTC · [Actions run](https://github.com/paulzerr/nidra/actions/runs/47852724660)
 
 | Platform / build | Install | PSG | EEG only | ez6 | ez6moe | Short / boundary / tail | Help |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -21,12 +21,12 @@ PSG checks include human labels; forehead checks use frozen v0.2.3 regression ou
 
 ## Cross-platform checks
 
-🔴 Failed or incomplete
+🟢 Passed
 
 | Case | Console logs | GUI visible | Console visible | Figure present | Displayed text | Stage/probability CSVs |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| psg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🔴 36/45 · 9 failed |
-| psg-eeg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🔴 36/45 · 9 failed |
+| psg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
+| psg-eeg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
 | ez6 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
 | ez6moe | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
 | short | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |

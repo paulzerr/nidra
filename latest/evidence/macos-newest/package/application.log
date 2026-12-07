@@ -3,8 +3,8 @@ Starting Flask server...
 OS: macOS-26.7.2-arm64-arm-64bit
 Python Version: 3.11.9 (v3.11.9:de54cf5be3, Apr  2 2024, 07:12:50) [Clang 13.0.0 (clang-1300.0.29.30)]
 Python Environment: /Library/Frameworks/Python.framework/Versions/3.11
-Running Directory: /private/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c
-Log File: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/nidra_logs/nidra_session_20261207_152713.log
+Running Directory: /private/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d
+Log File: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/nidra_logs/nidra_session_20261207_152727.log
 User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36
 --------------------------------------------------------------------------
 
@@ -34,37 +34,37 @@ Data loaded from /Users/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-
 Channels selected for scoring: ['EEG Fpz-Cz', 'EOG horizontal', 'EEG Pz-Oz']
 Found 2 channel groups.
 Reading 0 ... 3589999  =      0.000 ... 35899.990 secs...
-2026-12-07 15:28:25.438 Python[1817:12354] 2026-12-07 15:28:25.437857 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439030 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439079 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439107 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439125 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439149 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439167 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439206 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439227 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439243 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439258 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:25.439 Python[1817:12354] 2026-12-07 15:28:25.439279 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.397 Python[2058:13888] 2026-12-07 15:28:33.396834 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398337 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398435 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398460 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398485 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398505 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398522 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398553 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398570 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398585 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398601 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:33.398 Python[2058:13888] 2026-12-07 15:28:33.398616 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
 EOG channel(s) found, loading model u-sleep-nsrr-2024.onnx...
 Model loaded: '/Users/runner/Library/Application Support/NIDRA/models/u-sleep-nsrr-2024.onnx'
 Prediction started.
 Predicting on group 1/2: ['EEG Fpz-Cz', 'EOG horizontal']
 Predicting on group 2/2: ['EEG Pz-Oz', 'EOG horizontal']
 Prediction successful.
-Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg/psg_ST7011J0-PSG_hypnogram.csv'
-Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg/psg_ST7011J0-PSG_hypnodensity.csv'
+Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg/psg_ST7011J0-PSG_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg/psg_ST7011J0-PSG_hypnodensity.csv'
 Scoring complete. Making graph...
-Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg/psg_ST7011J0-PSG_figure.png
->> SUCCESS: Finished scoring ST7011J0-PSG.edf in 26.31 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg
+Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg/psg_ST7011J0-PSG_figure.png
+>> SUCCESS: Finished scoring ST7011J0-PSG.edf in 24.89 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 26.31 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg
+Total execution time: 24.90 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg
 ================================================================================
 /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/NIDRA/nidra_gui/app.py:412: RuntimeWarning: Channels contain different highpass filters. Highest filter setting will be stored.
   raw = mne.io.read_raw_edf(first_file, preload=False, verbose=False)
@@ -89,36 +89,36 @@ Data loaded from /Users/runner/work/nidra/nidra/.qa/cache/fixtures/psg/ST7011J0-
 Channels selected for scoring: ['EEG Fpz-Cz']
 Found 1 channel groups.
 Reading 0 ... 3589999  =      0.000 ... 35899.990 secs...
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.963972 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964203 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964231 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964250 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964267 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964293 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964315 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964334 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964350 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964365 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964381 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
-2026-12-07 15:28:51.977 Python[1817:14695] 2026-12-07 15:28:51.964396 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172313 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172610 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172641 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172695 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172714 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172749 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172933 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172949 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172964 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.172982 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.173000 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
+2026-12-07 15:28:57.184 Python[2058:15675] 2026-12-07 15:28:57.173018 [W:onnxruntime:Default, upsamplebase.h:178 UpsampleBase] `tf_half_pixel_for_nn` is deprecated since opset 13, yet this opset 13 model uses the deprecated attribute
 No EOG channels found, loading EEG-only model: u-sleep-nsrr-2024_eeg.onnx
 Model loaded: '/Users/runner/Library/Application Support/NIDRA/models/u-sleep-nsrr-2024_eeg.onnx'
 Prediction started.
 Predicting on group 1/1: ['EEG Fpz-Cz']
 Prediction successful.
-Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg-eeg/psg_ST7011J0-PSG_hypnogram.csv'
-Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg-eeg/psg_ST7011J0-PSG_hypnodensity.csv'
+Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg-eeg/psg_ST7011J0-PSG_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg-eeg/psg_ST7011J0-PSG_hypnodensity.csv'
 Scoring complete. Making graph...
-Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg-eeg/psg_ST7011J0-PSG_figure.png
->> SUCCESS: Finished scoring ST7011J0-PSG.edf in 11.69 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg-eeg
+Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg-eeg/psg_ST7011J0-PSG_figure.png
+>> SUCCESS: Finished scoring ST7011J0-PSG.edf in 11.41 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg-eeg
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 11.69 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results psg-eeg
+Total execution time: 11.41 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results psg-eeg
 ================================================================================
 
 ================================================================================
@@ -135,19 +135,19 @@ Using channel 'EEG L' from EEG_L.edf and 'EEG R' from EEG_R.edf
 Loading data from: '/Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf'
 Prediction started...
 Prediction successful.
-Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6/forehead_EEG_L_hypnogram.csv'
-Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6/forehead_EEG_L_hypnodensity.csv'
+Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6/forehead_EEG_L_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6/forehead_EEG_L_hypnodensity.csv'
 Scoring complete. Making graph...
-Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6/forehead_EEG_L_graph.png
->> SUCCESS: Finished scoring EEG_L.edf in 7.99 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6
+Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6/forehead_EEG_L_graph.png
+>> SUCCESS: Finished scoring EEG_L.edf in 8.82 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 7.99 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6
+Total execution time: 8.82 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6
 ================================================================================
 
 ================================================================================
@@ -164,19 +164,19 @@ Using channel 'EEG L' from EEG_L.edf and 'EEG R' from EEG_R.edf
 Loading data from: '/Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf'
 Prediction started...
 Prediction successful.
-Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6moe/forehead_EEG_L_hypnogram.csv'
-Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6moe/forehead_EEG_L_hypnodensity.csv'
+Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6moe/forehead_EEG_L_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6moe/forehead_EEG_L_hypnodensity.csv'
 Scoring complete. Making graph...
-Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6moe/forehead_EEG_L_graph.png
->> SUCCESS: Finished scoring EEG_L.edf in 51.11 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6moe
+Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6moe/forehead_EEG_L_graph.png
+>> SUCCESS: Finished scoring EEG_L.edf in 54.73 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6moe
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 51.11 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results ez6moe
+Total execution time: 54.73 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6moe
 ================================================================================
 
 ================================================================================
@@ -193,19 +193,19 @@ Channels selected for scoring: ['EEG left', 'EEG right']
 Loading data from: '/Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-50.edf'
 Prediction started...
 Prediction successful.
-Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results short/fixtures_forehead-50_hypnogram.csv'
-Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results short/fixtures_forehead-50_hypnodensity.csv'
+Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results short/fixtures_forehead-50_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results short/fixtures_forehead-50_hypnodensity.csv'
 Scoring complete. Making graph...
-Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results short/fixtures_forehead-50_graph.png
->> SUCCESS: Finished scoring forehead-50.edf in 5.13 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results short
+Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results short/fixtures_forehead-50_graph.png
+>> SUCCESS: Finished scoring forehead-50.edf in 5.92 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results short
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 5.13 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results short
+Total execution time: 5.92 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results short
 ================================================================================
 
 ================================================================================
@@ -222,19 +222,19 @@ Channels selected for scoring: ['EEG left', 'EEG right']
 Loading data from: '/Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-100.edf'
 Prediction started...
 Prediction successful.
-Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results boundary/fixtures_forehead-100_hypnogram.csv'
-Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results boundary/fixtures_forehead-100_hypnodensity.csv'
+Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results boundary/fixtures_forehead-100_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results boundary/fixtures_forehead-100_hypnodensity.csv'
 Scoring complete. Making graph...
-Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results boundary/fixtures_forehead-100_graph.png
->> SUCCESS: Finished scoring forehead-100.edf in 1.32 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results boundary
+Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results boundary/fixtures_forehead-100_graph.png
+>> SUCCESS: Finished scoring forehead-100.edf in 1.71 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results boundary
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 1.32 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results boundary
+Total execution time: 1.71 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results boundary
 ================================================================================
 
 ================================================================================
@@ -251,17 +251,17 @@ Channels selected for scoring: ['EEG left', 'EEG right']
 Loading data from: '/Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-101.edf'
 Prediction started...
 Prediction successful.
-Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results tail/fixtures_forehead-101_hypnogram.csv'
-Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results tail/fixtures_forehead-101_hypnodensity.csv'
+Sleep stages saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results tail/fixtures_forehead-101_hypnogram.csv'
+Classifier probabilities (hypnodensity) saved to: '/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results tail/fixtures_forehead-101_hypnodensity.csv'
 Scoring complete. Making graph...
-Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results tail/fixtures_forehead-101_graph.png
->> SUCCESS: Finished scoring forehead-101.edf in 8.92 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results tail
+Figure saved to /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results tail/fixtures_forehead-101_graph.png
+>> SUCCESS: Finished scoring forehead-101.edf in 8.73 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results tail
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 8.92 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results tail
+Total execution time: 8.73 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results tail
 ================================================================================

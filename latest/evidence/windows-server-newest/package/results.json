@@ -2,7 +2,7 @@
   "platform": "windows-server-newest",
   "name": "Windows Server 2025 \u00b7 x64",
   "engine": "package",
-  "version": "0.2.4.dev47852722570001",
+  "version": "0.2.4",
   "commit": "7386b9a3c8667cf7a9de6ab93793c426a0b3a210",
   "qa_commit": "46900178562da3bbe67df5e947bbab8c4e07ac1a",
   "source_repository": "paulzerr/nidra",
@@ -66,7 +66,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 20.81
+      "seconds": 21.67
     },
     "psg-eeg": {
       "name": "PSG EEG-only fallback",
@@ -125,7 +125,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 11.03
+      "seconds": 11.12
     },
     "ez6": {
       "name": "Forehead ez6 full night",
@@ -141,7 +141,7 @@
         "max_probability_error": 6.63776397735738e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 6.44
+      "seconds": 6.41
     },
     "ez6moe": {
       "name": "Forehead ez6moe full night",
@@ -157,7 +157,7 @@
         "max_probability_error": 5.699157714644798e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 26.17
+      "seconds": 26.19
     },
     "short": {
       "name": "Forehead 50 epochs",
@@ -173,7 +173,7 @@
         "max_probability_error": 5.174751281922241e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 4.48
+      "seconds": 6.17
     },
     "boundary": {
       "name": "Forehead 100 epochs",
@@ -189,7 +189,7 @@
         "max_probability_error": 5.203857421642866e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 2.19
+      "seconds": 2.33
     },
     "tail": {
       "name": "Forehead 101 epochs",
@@ -205,7 +205,7 @@
         "max_probability_error": 5.361099243428313e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 6.19
+      "seconds": 6.66
     },
     "help": {
       "status": "pass",
@@ -215,7 +215,7 @@
       ]
     }
   },
-  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852722570",
+  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852724660",
   "install": {
     "status": "pass",
     "reason": "Installed artifact launched successfully"

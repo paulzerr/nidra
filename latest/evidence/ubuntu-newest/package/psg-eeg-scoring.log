@@ -10,13 +10,13 @@ The following 1 recordings will be scored:
 Channels selected for scoring: ['EEG Fpz-Cz']
 Predicting on group 1/1: ['EEG Fpz-Cz']
 Scoring complete. Making graph...
->> SUCCESS: Finished scoring ST7011J0-PSG.edf in 5.88 seconds.
-   Results saved to: /tmp/NIDRA QA zhqo8_3i/Results psg-eeg
+>> SUCCESS: Finished scoring ST7011J0-PSG.edf in 6.04 seconds.
+   Results saved to: /tmp/NIDRA QA svlufzeh/Results psg-eeg
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 5.88 seconds.
-All results saved in: /tmp/NIDRA QA zhqo8_3i/Results psg-eeg
+Total execution time: 6.04 seconds.
+All results saved in: /tmp/NIDRA QA svlufzeh/Results psg-eeg
 ================================================================================

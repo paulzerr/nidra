@@ -7,13 +7,13 @@ The following 1 recordings will be scored:
 [1/1] Processing: /Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead-101.edf
 Channels selected for scoring: ['EEG left', 'EEG right']
 Scoring complete. Making graph...
->> SUCCESS: Finished scoring forehead-101.edf in 8.92 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results tail
+>> SUCCESS: Finished scoring forehead-101.edf in 8.73 seconds.
+   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results tail
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 8.92 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA jvf7nb7c/Results tail
+Total execution time: 8.73 seconds.
+All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results tail
 ================================================================================

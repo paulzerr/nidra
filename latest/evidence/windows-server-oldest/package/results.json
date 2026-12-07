@@ -2,7 +2,7 @@
   "platform": "windows-server-oldest",
   "name": "Windows Server 2022 \u00b7 x64",
   "engine": "package",
-  "version": "0.2.4.dev47852722570001",
+  "version": "0.2.4",
   "commit": "7386b9a3c8667cf7a9de6ab93793c426a0b3a210",
   "qa_commit": "46900178562da3bbe67df5e947bbab8c4e07ac1a",
   "source_repository": "paulzerr/nidra",
@@ -66,7 +66,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 21.11
+      "seconds": 21.05
     },
     "psg-eeg": {
       "name": "PSG EEG-only fallback",
@@ -125,7 +125,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 10.76
+      "seconds": 10.88
     },
     "ez6": {
       "name": "Forehead ez6 full night",
@@ -141,7 +141,7 @@
         "max_probability_error": 5.924034118809374e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 6.17
+      "seconds": 6.16
     },
     "ez6moe": {
       "name": "Forehead ez6moe full night",
@@ -157,7 +157,7 @@
         "max_probability_error": 6.033210754319285e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 18.17
+      "seconds": 24.17
     },
     "short": {
       "name": "Forehead 50 epochs",
@@ -189,7 +189,7 @@
         "max_probability_error": 4.990865159779854e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 2.17
+      "seconds": 2.16
     },
     "tail": {
       "name": "Forehead 101 epochs",
@@ -205,7 +205,7 @@
         "max_probability_error": 4.997787475535809e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 4.47
+      "seconds": 6.17
     },
     "help": {
       "status": "pass",
@@ -215,7 +215,7 @@
       ]
     }
   },
-  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852722570",
+  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852724660",
   "install": {
     "status": "pass",
     "reason": "Installed artifact launched successfully"

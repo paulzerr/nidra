@@ -9,13 +9,13 @@ Channels selected for scoring: ['EEG Fpz-Cz', 'EOG horizontal', 'EEG Pz-Oz']
 Predicting on group 1/2: ['EEG Fpz-Cz', 'EOG horizontal']
 Predicting on group 2/2: ['EEG Pz-Oz', 'EOG horizontal']
 Scoring complete. Making graph...
->> SUCCESS: Finished scoring ST7011J0-PSG.edf in 11.72 seconds.
-   Results saved to: /tmp/NIDRA QA zhqo8_3i/Results psg
+>> SUCCESS: Finished scoring ST7011J0-PSG.edf in 11.75 seconds.
+   Results saved to: /tmp/NIDRA QA svlufzeh/Results psg
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 11.72 seconds.
-All results saved in: /tmp/NIDRA QA zhqo8_3i/Results psg
+Total execution time: 11.75 seconds.
+All results saved in: /tmp/NIDRA QA svlufzeh/Results psg
 ================================================================================

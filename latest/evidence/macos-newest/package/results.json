@@ -2,7 +2,7 @@
   "platform": "macos-newest",
   "name": "macOS 26 \u00b7 Apple Silicon",
   "engine": "package",
-  "version": "0.2.4.dev47852722570001",
+  "version": "0.2.4",
   "commit": "7386b9a3c8667cf7a9de6ab93793c426a0b3a210",
   "qa_commit": "46900178562da3bbe67df5e947bbab8c4e07ac1a",
   "source_repository": "paulzerr/nidra",
@@ -66,7 +66,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 31.17
+      "seconds": 28.41
     },
     "psg-eeg": {
       "name": "PSG EEG-only fallback",
@@ -125,7 +125,7 @@
         }
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 13.08
+      "seconds": 12.86
     },
     "ez6": {
       "name": "Forehead ez6 full night",
@@ -141,7 +141,7 @@
         "max_probability_error": 7.085762023795183e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 8.78
+      "seconds": 10.39
     },
     "ez6moe": {
       "name": "Forehead ez6moe full night",
@@ -157,7 +157,7 @@
         "max_probability_error": 5.9409713748515e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 52.48
+      "seconds": 56.74
     },
     "short": {
       "name": "Forehead 50 epochs",
@@ -173,7 +173,7 @@
         "max_probability_error": 5.174751281922241e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 6.72
+      "seconds": 6.68
     },
     "boundary": {
       "name": "Forehead 100 epochs",
@@ -189,7 +189,7 @@
         "max_probability_error": 6.312122344809268e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 2.68
+      "seconds": 2.64
     },
     "tail": {
       "name": "Forehead 101 epochs",
@@ -205,7 +205,7 @@
         "max_probability_error": 5.713233948156926e-07
       },
       "reason": "Outputs and reference comparison passed",
-      "seconds": 10.5
+      "seconds": 10.33
     },
     "help": {
       "status": "pass",
@@ -215,7 +215,7 @@
       ]
     }
   },
-  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852722570",
+  "run_url": "https://github.com/paulzerr/nidra/actions/runs/47852724660",
   "install": {
     "status": "pass",
     "reason": "Installed artifact launched successfully"
