@@ -7,13 +7,13 @@ The following 1 recordings will be scored:
 [1/1] Processing: /Users/runner/work/nidra/nidra/.qa/cache/fixtures/forehead/EEG_L.edf
 Using channel 'EEG L' from EEG_L.edf and 'EEG R' from EEG_R.edf
 Scoring complete. Making graph...
->> SUCCESS: Finished scoring EEG_L.edf in 8.82 seconds.
-   Results saved to: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6
+>> SUCCESS: Finished scoring EEG_L.edf in 10.37 seconds.
+   Results saved to: /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/NIDRA QA 3_443e1f/Results ez6
 --------------------------------------------------------------------------------
 
 ================================================================================
 PROCESSING COMPLETE
 1 of 1 recording(s) processed successfully.
-Total execution time: 8.82 seconds.
-All results saved in: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/NIDRA QA kftccc5d/Results ez6
+Total execution time: 10.37 seconds.
+All results saved in: /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/NIDRA QA 3_443e1f/Results ez6
 ================================================================================

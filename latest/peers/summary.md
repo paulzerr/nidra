@@ -6,14 +6,14 @@ Every matching case is compared across all OS/build pairs. No approved screensho
 
 | Case | Console logs | GUI visible | Console visible | Figure present | Displayed text | Stage/probability CSVs |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| psg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
-| psg-eeg | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
-| ez6 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
-| ez6moe | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
-| short | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
-| boundary | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
-| tail | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 | 🟢 45/45 |
+| psg | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable |
+| psg-eeg | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable |
+| ez6 | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable |
+| ez6moe | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable |
+| short | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable |
+| boundary | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable |
+| tail | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable | ⚪ 21/45 · 24 unavailable |
 
 Direct CSV checks require equal epoch counts, exactly equal stage labels, canonical columns, finite normalized probabilities and every probability within absolute tolerance 0.00002 (0.002 percentage points). Unavailable evidence remains grey and prevents the automatic check from passing.
 
-Independent regression check: 70/70 scoring cases matched their frozen stage labels exactly.
+Independent regression check: 49/49 scoring cases matched their frozen stage labels exactly.
