@@ -1,4 +1,5 @@
 include CHANGELOG.md
-include build_support.py manual_source.json
+include build_support.py manual_source.json neutralino_source.json
+recursive-include NIDRA/nidra_gui/neutralino *
 include tools/release_version.py
 recursive-include NIDRA/manual *

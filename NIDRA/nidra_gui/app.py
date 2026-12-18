@@ -264,7 +264,8 @@ def start_scoring():
 
     worker_thread = threading.Thread(
         target=_run_scoring,
-        args=(data, cancel_event)
+        args=(data, cancel_event),
+        daemon=True,
     )
     worker_thread.start()
     return jsonify({'status': 'success', 'message': 'Scoring process initiated.'})
@@ -481,6 +482,8 @@ def alive_ping():
 
 @app.route('/goodbye', methods=['POST'])
 def goodbye():
+    if app.config.get('NIDRA_DESKTOP'):
+        return jsonify({'status': 'ok'})
     logger.info("Received /goodbye signal from frontend. Shutting down.")
     threading.Thread(target=lambda: (time.sleep(1), os._exit(0))).start()
     return jsonify({'status': 'ok'})
@@ -491,6 +494,8 @@ def register_frontend():
     Receives the frontend's URL and starts the monitoring thread.
     """
     global frontend_url, last_frontend_contact, probe_thread
+    if app.config.get('NIDRA_DESKTOP'):
+        return jsonify({'status': 'success'})
     data = request.json
     url = data.get('url')
     if not url:

@@ -28,4 +28,4 @@ nidra = "NIDRA.nidra_gui.launcher:main"
 packages = { find = { include = ["NIDRA*"], exclude = ["examples*"] } }
 
 [tool.setuptools.package-data]
-"NIDRA" = ["nidra_gui/neutralino/resources/**", "manual/**"]
+"NIDRA" = ["nidra_gui/neutralino/resources/**", "nidra_gui/neutralino/bin/*", "nidra_gui/neutralino/neutralino.config.json", "nidra_gui/neutralino/LICENSE.txt", "manual/**"]

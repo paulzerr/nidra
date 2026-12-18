@@ -32,7 +32,6 @@ final_datas = [
 
 final_hiddenimports = [
     'decorator',
-    'webview',
     'scipy',
     'pandas',
     'werkzeug',

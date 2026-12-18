@@ -30,7 +30,7 @@ jobs:
       - name: Install build tooling
         run: python -m pip install --upgrade build twine
 
-      - name: Build wheel and source distribution with offline manual
+      - name: Build wheel and source distribution with manual and Neutralino
         run: python -m build
 
       - name: Validate distribution metadata

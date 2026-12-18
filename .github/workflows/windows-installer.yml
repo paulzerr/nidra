@@ -36,7 +36,7 @@ jobs:
           PACKAGE_VERSION: ${{ inputs.version }}
         run: python tools/release_version.py set "$env:PACKAGE_VERSION"
 
-      - name: Bundle pinned offline manual
+      - name: Bundle pinned manual and Neutralino runtime
         run: python build_support.py
 
       - name: Install build dependencies and current source

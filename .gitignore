@@ -21,6 +21,7 @@ old/
 .tmp/
 NIDRA.egg-info/
 NIDRA/manual/
+NIDRA/nidra_gui/neutralino/bin/
 
 !NIDRA/nidra_gui/dist/
 !NIDRA/nidra_gui/dist/**

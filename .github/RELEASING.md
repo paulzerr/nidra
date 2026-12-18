@@ -48,6 +48,21 @@ the same copy before PyInstaller. Help serves these local files; it never fetche
 the website at runtime. Developers running directly from a Git checkout should
 run `python build_support.py` once before opening Help.
 
+## Bundle the desktop runtime
+
+The same build helper bundles Neutralino from `neutralino_source.json`, verifying
+the release archive and each binary against pinned SHA-256 checksums. The source
+distribution and wheel include Linux x64/ARM64/ARMv7, macOS Intel/Apple Silicon
+and Windows x64 binaries, the config, client library and third-party license.
+Building a wheel from the source distribution reuses these files offline.
+PyInstaller includes the same runtime directory in the Windows installer.
+
+To update Neutralino, update the version and checksums in `neutralino_source.json`
+and `cli.binaryVersion` in `neutralino.config.json`, refresh its `LICENSE.txt`,
+then run `python build_support.py`. Verify a real desktop launch, native file and
+folder dialogs, Help, page reload and window-close shutdown on each supported OS.
+The runtime is never downloaded at application startup.
+
 ## Publish an official version
 
 After the preview is verified, set `pyproject.toml` to the final version, update

@@ -1,7 +1,10 @@
 
-import time
 import os
+from pathlib import Path
+import platform
 import socket
+import subprocess
+import sys
 import threading
 import webbrowser
 import multiprocessing
@@ -35,8 +38,6 @@ class ServerWrapper(threading.Thread):
     def __init__(self, app, port):
         super().__init__(daemon=True)
         self.server = make_server('127.0.0.1', port, app, threaded=True)
-        self.ctx = app.app_context()
-        self.ctx.push()
 
     def run(self):
         print("Starting Flask server...")
@@ -45,12 +46,62 @@ class ServerWrapper(threading.Thread):
     def shutdown(self):
         print("Shutting down Flask server...")
         self.server.shutdown()
+        self.server.server_close()
+
+
+def neutralino_binary() -> Path:
+    root = Path(getattr(sys, '_MEIPASS', Path(__file__).resolve().parent)) / 'neutralino'
+    machine = platform.machine().lower()
+    if sys.platform == 'win32' and machine in ('amd64', 'x86_64', 'arm64'):
+        name = 'neutralino-win_x64.exe'
+    elif sys.platform == 'darwin' and machine in ('x86_64', 'arm64', 'aarch64'):
+        name = 'neutralino-mac_arm64' if machine != 'x86_64' else 'neutralino-mac_x64'
+    elif sys.platform.startswith('linux') and machine in ('x86_64', 'aarch64', 'arm64', 'armv7l'):
+        arch = {'x86_64': 'x64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv7l': 'armhf'}[machine]
+        name = f'neutralino-linux_{arch}'
+    else:
+        raise RuntimeError(f'Neutralino does not support {sys.platform}/{machine}. Use NIDRA_BROWSER=1.')
+    binary = root / 'bin' / name
+    if not binary.is_file():
+        raise FileNotFoundError(
+            f'Neutralino runtime missing: {binary}. '
+            'From a source checkout, run python build_support.py; '
+            'for an installed package, reinstall NIDRA. Use NIDRA_BROWSER=1 for browser mode.'
+        )
+    return binary
+
+
+def run_neutralino(url: str) -> None:
+    binary = neutralino_binary()
+    # Wheels installed by pip may lose executable permission on Unix.
+    if os.name != 'nt' and not os.access(binary, os.X_OK):
+        binary.chmod(binary.stat().st_mode | 0o111)
+    process = subprocess.Popen([
+        str(binary), f'--path={binary.parent.parent}', '--res-mode=directory',
+        '--mode=window', f'--url={url}',
+    ])
+    try:
+        returncode = process.wait()
+        if returncode:
+            raise RuntimeError(
+                f'Neutralino exited with status {returncode}. '
+                'Check the runtime output and the desktop prerequisites in README.md.'
+            )
+    finally:
+        if process.poll() is None:
+            process.terminate()
+            try:
+                process.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()
 
 def main():
     """
-    Starts the Flask server in a background thread and then launches the browser.
+    Serve the GUI locally and display it in a Neutralino desktop window.
     """
     multiprocessing.set_start_method('spawn', force=True)
+    multiprocessing.freeze_support()
 
     # One-shot silent Matplotlib font cache build to suppress FreeType emoji noise
     try:
@@ -73,60 +124,31 @@ def main():
     except Exception:
         pass
 
-    # start the flask server in its own process
+    browser = os.environ.get('NIDRA_BROWSER') == '1'
+    headless = os.environ.get('NIDRA_NO_BROWSER') == '1'
+    nidra_app.app.config['NIDRA_DESKTOP'] = not browser and not headless
+
+    # make_server binds the socket before the window is launched.
     port = int(os.environ['NIDRA_PORT']) if os.environ.get('NIDRA_PORT') else find_free_port()
     server = ServerWrapper(nidra_app.app, port)
     server.start()
 
-    run_neutralino = False  # use browser by default, TODO: fix neutralino madness
-
-    if not run_neutralino:
-        # --- Browser-based GUI Logic ---
-        url = f"http://127.0.0.1:{port}"
-        time.sleep(1)
-        if os.environ.get('NIDRA_NO_BROWSER') != '1':
+    url = f'http://127.0.0.1:{port}'
+    print(f'NIDRA GUI: {url}', flush=True)
+    try:
+        if headless:
+            server.join()
+        elif browser:
             webbrowser.open(url)
-        try:
             server.join()
-        except KeyboardInterrupt:
-            server.shutdown()
-            server.join()
-    # else:
-    #     if sys.platform == "win32":
-    #         binary_name = "neutralino-win_x64.exe"
-    #     elif sys.platform == "darwin":
-    #         binary_name = "neutralino-mac_10"
-    #     else:
-    #         binary_name = "neutralino-linux_x64"
-    #     binary_path = get_resource_path(f"neutralino/{binary_name}")
-
-    #     url = f"http://127.0.0.1:{port}"
-    #     neutralino_process = None
-    #     try:
-    #         time.sleep(1)
-    #         with open(os.devnull, 'w') as devnull:
-    #             neutralino_process = subprocess.Popen(
-    #                 [binary_path, f'--url={url}'],
-    #                 cwd=os.path.dirname(binary_path),
-    #                 stdout=devnull, stderr=devnull
-    #             )
-    #         neutralino_process.wait() 
-
-    #     except FileNotFoundError:
-    #         print(f"Neutralino binary not found at {binary_path}.")
-    #         print("Falling back to opening in the default web browser.")
-    #         webbrowser.open(url)
-    #         server.join() 
-
-    #     except KeyboardInterrupt:
-    #         print("\nCtrl+C detected. Shutting down Neutralino and server...")
-    #         if neutralino_process:
-    #             neutralino_process.terminate()
-        
-    #     finally:
-    #         print("Shutting down server...")
-    #         server.shutdown()
-    #         server.join()
+        else:
+            run_neutralino(url)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        nidra_app.cancel_event.set()
+        server.shutdown()
+        server.join()
 
     print("Server has shut down. Exiting.")
 

@@ -1,4 +1,20 @@
 function initializeApp() {
+    const desktop = typeof Neutralino !== 'undefined';
+    if (desktop) Neutralino.init();
+
+    async function selectPath(folder) {
+        if (desktop) {
+            const path = folder
+                ? await Neutralino.os.showFolderDialog('Select a folder')
+                : (await Neutralino.os.showOpenDialog('Select an input file', {
+                    filters: [{name: 'Sleep recordings or path lists', extensions: ['edf', 'bdf', 'txt']}],
+                    multiSelections: false
+                }))[0];
+            return path ? {status: 'success', path} : {status: 'cancelled'};
+        }
+        const response = await fetch(folder ? '/select-directory' : '/select-input-file');
+        return response.json();
+    }
     const stoppedPageHTML = `
     <div style="font-family: sans-serif; text-align: center; padding: 2em; position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%);">
         <h1>NIDRA has stopped due to timeout.</h1>
@@ -183,10 +199,9 @@ function initializeApp() {
 
     const handleBrowseFolder = async (targetInputId) => {
         try {
-            const response = await fetch('/select-directory');
-            const result = await response.json();
+            const result = await selectPath(true);
 
-            if (response.ok && result.status === 'success') {
+            if (result.status === 'success') {
                 const path = result.path;
                 document.getElementById(targetInputId).value = path;
 
@@ -210,10 +225,9 @@ function initializeApp() {
 
     const handleBrowseFile = async () => {
         try {
-            const response = await fetch('/select-input-file');
-            const result = await response.json();
+            const result = await selectPath(false);
 
-            if (response.ok && result.status === 'success') {
+            if (result.status === 'success') {
                 const filePath = result.path;
                 document.getElementById('input-dir').value = filePath;
 
@@ -248,8 +262,17 @@ function initializeApp() {
     browseInputFileBtn.addEventListener('click', handleBrowseFile);
     browseOutputDirBtn.addEventListener('click', () => handleBrowseFolder('output-dir'));
     
-    helpBtn.addEventListener('click', () => {
-        window.open('/docs/manual.html', '_blank');
+    helpBtn.addEventListener('click', async () => {
+        if (desktop) {
+            try {
+                await Neutralino.os.open(new URL('/docs/manual.html', window.location.origin).href);
+            } catch (error) {
+                console.error('Failed to open manual:', error);
+                alert('Could not open the manual in your browser.');
+            }
+        } else {
+            window.open('/docs/manual.html', '_blank');
+        }
     });
 
     showExampleBtn.addEventListener('click', async () => {
@@ -379,7 +402,7 @@ function initializeApp() {
     // When the user closes the tab, send a final signal to the backend.
     window.addEventListener('beforeunload', () => {
         // Use sendBeacon as it's more reliable for requests during page unload.
-        if (navigator.sendBeacon) {
+        if (!desktop && navigator.sendBeacon) {
             navigator.sendBeacon('/goodbye', new Blob());
         }
     });
@@ -403,7 +426,7 @@ function initializeApp() {
         }
     }
 
-    registerFrontend();
+    if (!desktop) registerFrontend();
     const backendStatusInterval = setInterval(checkBackendStatus, 5000); // Check every 5 seconds
 }
 

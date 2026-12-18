@@ -7,20 +7,21 @@ import sys
 import platform
 
 
-def bundle_manual():
+def bundle_resources():
     helper = runpy.run_path(str(Path(__file__).with_name("build_support.py")))
     helper["ensure_manual"]()
+    helper["ensure_neutralino"]()
 
 
 class build_py(_build_py):
     def run(self):
-        bundle_manual()
+        bundle_resources()
         super().run()
 
 
 class sdist(_sdist):
     def run(self):
-        bundle_manual()
+        bundle_resources()
         super().run()
 
 # Base dependencies from pyproject.toml
@@ -37,7 +38,6 @@ install_requires = [
     #"pydantic==2.33.0",
     "appdirs",
     "requests",
-    "pywebview",
     "psutil",
 ]
  

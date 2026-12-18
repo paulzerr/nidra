@@ -8,32 +8,19 @@
   "url": "/",
   "enableServer": true,
   "enableNativeAPI": true,
-  "tokenSecurity": "one-time",
   "logging": {
     "enabled": false,
-    "writeToLogFile": true
+    "writeToLogFile": false
   },
   "nativeAllowList": [
-    "app.*",
-    "os.*",
-    "debug.log"
+    "os.showOpenDialog",
+    "os.showFolderDialog",
+    "os.open"
   ],
-  "globalVariables": {
-    "TEST1": "Hello",
-    "TEST2": [
-      2,
-      4,
-      5
-    ],
-    "TEST3": {
-      "value1": 10,
-      "value2": {}
-    }
-  },
   "modes": {
     "window": {
       "title": "NIDRA Sleep Autoscorer",
-      "icon": "/icons/appIcon.png",
+      "icon": "/resources/icons/appIcon.png",
       "width": 1200,
       "height": 720,
       "minWidth": 900,
@@ -46,30 +33,9 @@
       "maximize": true,
       "hidden": false,
       "resizable": true,
-      "exitProcessOnClose": true
-    },
-    "browser": {
-      "globalVariables": {
-        "TEST": "Test value browser"
-      },
-      "nativeBlockList": [
-        "filesystem.*"
-      ]
-    },
-    "cloud": {
-      "url": "/resources/#cloud",
-      "nativeAllowList": [
-        "app.*"
-      ]
-    },
-    "chrome": {
-      "width": 800,
-      "height": 500,
-      "args": "--user-agent=\"Neutralinojs chrome mode\"",
-      "nativeBlockList": [
-        "filesystem.*",
-        "os.*"
-      ]
+      "exitProcessOnClose": true,
+      "injectClientLibrary": true,
+      "useSavedState": false
     }
   },
   "cli": {
@@ -77,7 +43,9 @@
     "resourcesPath": "/resources/",
     "extensionsPath": "/extensions/",
     "clientLibrary": "/resources/js/neutralino.js",
-    "binaryVersion": "6.2.0",
+    "binaryVersion": "6.4.0",
     "clientVersion": "6.2.0"
-  }
+  },
+  "dataLocation": "system",
+  "storageLocation": "system"
 }

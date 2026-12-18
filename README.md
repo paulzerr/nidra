@@ -33,6 +33,26 @@ scorer.score()
 
 For maintainers: [preview builds, releases and the bundled manual](https://github.com/paulzerr/nidra/blob/master/.github/RELEASING.md).
 
+## Desktop GUI
+
+`nidra` opens the GUI in its own Neutralino window. Closing the window stops
+NIDRA, including any running scoring job. File and folder selection use native
+desktop dialogs; Help opens the bundled manual in your usual browser.
+
+The Python package and Windows installer include the pinned Neutralino runtime;
+launching the GUI does not download it. Windows needs Microsoft Edge WebView2
+Runtime (normally present on Windows 10/11). macOS uses the built-in WebKit.
+Linux needs a graphical desktop, GTK 3, WebKitGTK 4.1 and either Zenity or KDialog
+for file pickers (for example,
+`sudo apt install libgtk-3-0 libwebkit2gtk-4.1-0 zenity` on Debian/Ubuntu).
+
+For browser mode, set `NIDRA_BROWSER=1` before launching. For a server without
+opening any window, set `NIDRA_NO_BROWSER=1`; this takes precedence over browser
+mode. `NIDRA_PORT` selects the local server port. Stop headless mode with Ctrl+C.
+
+When running from a Git checkout, first run `python build_support.py` to prepare
+the pinned manual and Neutralino binaries, then `python launch_gui.py`.
+
 
 ## Features
  
